@@ -1,0 +1,22 @@
+[user]
+	email = kirasolovey09@gmail.com
+	name = Kirill Solovey
+[alias]
+	pl = pull
+	ps = push
+	a = add
+	d = diff
+	st = status
+	co = checkout
+	br = branch
+	c = commit
+	ca = commit --all
+	cm = commit --message
+	cam = commit --all --message
+	cl = clone --recurse-submodules
+	lg = log --oneline --decorate --graph
+[init]
+	defaultBranch = main
+
+[url "ssh://git@github.com/kirisol/"]
+	insteadOf = my:

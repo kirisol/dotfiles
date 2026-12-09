@@ -1,0 +1,78 @@
+### Dev
+
+[settings]
+npm.package_manager = "bun"
+pipx.uvx = true
+python.uv_venv_auto = true
+
+[tools]
+"aqua:numtide/treefmt" = "latest"
+
+dprint = "latest"
+
+shfmt = "latest"
+tombi = "latest"
+"aqua:quarylabs/sqruff" = "latest"
+"cargo:fmtron" = "latest"
+"cargo:kdl-lsp" = "latest"
+"cargo:psfmt" = "latest"
+
+typos = "latest"
+"github:tekumara/typos-lsp" = "latest"
+
+just = "latest"
+"github:terror/just-lsp" = "latest"
+
+nushell = "latest"
+"github:nushell/nufmt" = "latest"
+
+zig = "latest"
+zls = "latest"
+clang-format = "latest"
+"github:clangd/clangd" = "latest"
+
+rust = { version = "latest", components = ["rust-analyzer", "rust-src"] }
+
+go = "latest"
+"go:golang.org/x/tools/gopls" = "latest"
+
+java = "latest"
+kotlin = "latest"
+"github:Hessesian/kmp-lsp" = "latest"
+
+lua = "latest"
+stylua = "latest"
+"aqua:Kampfkarren/selene" = "latest"
+lua-language-server = "latest"
+
+bun = "latest"
+deno = "latest"
+node = "latest"
+biome = "latest"
+"npm:typescript-language-server" = "latest"
+"npm:vscode-langservers-extracted" = "latest"
+"npm:yaml-language-server" = "latest"
+
+uv = "latest"
+python = "latest"
+ruff = "latest"
+ty = "latest"
+
+perl = "latest"
+"github:tree-sitter-perl/perl-lsp" = "latest"
+
+php = "latest"
+mago = "latest"
+"github:AJenbo/phpantom_lsp" = "latest"
+
+"aqua:Mic92/nixfmt-rs" = "latest"
+"cargo:https://github.com/oxalica/nil" = "latest"
+
+typst = "latest"
+typstyle = "latest"
+tinymist = "latest"
+
+"github:cccheng/kconfig-lsp" = "latest"
+"github:igor-prusov/dts-lsp" = "latest"
+
+"github:Feel-ix-343/markdown-oxide" = "latest"

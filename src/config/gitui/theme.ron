@@ -1,0 +1,5 @@
+(
+    selection_bg: Some("DarkGray"),
+    cmdbar_bg: Some("Black"),
+    cmdbar_extra_lines_bg: Some("Black"),
+)

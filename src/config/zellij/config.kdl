@@ -1,0 +1,16 @@
+/- kdl-version 1
+-
+// Theme
+theme_dark "catppuccin-frappe"
+theme_light "catppuccin-latte"
+-
+// Mode
+default_mode "locked"
+-
+// Sessions
+attach_to_session true
+serialize_pane_viewport true
+-
+// Info
+show_startup_tips false
+show_release_notes false

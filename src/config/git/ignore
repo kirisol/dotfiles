@@ -1,0 +1,56 @@
+#### Global gitignore
+
+!.gitkeep
+
+### OS specific
+
+## Linux
+.directory
+.fuse_hidden*
+
+# Disk root
+.Trash-*
+.nfs*
+
+## MacOS
+.DS_Store
+._*
+Icon\r
+
+# Disk root
+.DocumentRevisions-V100
+.Spotlight-V100
+.Trashes
+.VolumeIcon.icns
+.fseventsd
+
+## Windows
+*.lnk
+[Dd]esktop.ini
+[Tt]humbs.db
+
+# Disk root
+$RECYCLE.BIN
+System Volume Information
+
+### Editors
+*~
+.~*
+*.swo
+*.swp
+.idea/
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/tasks.json
+
+### Temp
+*.bak
+*.temp
+*.tmp
+
+## Downloads
+*.crdownload
+*.part

@@ -1,0 +1,16 @@
+- defaults:
+    link:
+      create: true
+      force: true
+      relink: true
+      type: symlink
+
+- clean: ["~", "~/.config"]
+
+- link:
+    ~/.config/:
+      glob: true
+      path: config/*
+
+    ~/.bashrc: bashrc.bash
+    ~/.editorconfig: editorconfig.ini

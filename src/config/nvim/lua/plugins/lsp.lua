@@ -1,0 +1,104 @@
+return {
+  { "mason-org/mason.nvim", enabled = false },
+  { "mason-org/mason-lspconfig.nvim", enabled = false },
+  {
+    "nvim-treesitter/nvim-treesitter",
+    opts = {
+      ensure_installed = {
+        "cpp",
+        "devicetree",
+        "editorconfig",
+        "fish",
+        "go",
+        "hjson",
+        "ini",
+        "java",
+        "javadoc",
+        "just",
+        "kconfig",
+        "kdl",
+        "kotlin",
+        "make",
+        "nix",
+        "nu",
+        "ron",
+        "rust",
+        "typst",
+        "zig",
+      },
+    },
+  },
+  {
+    "stevearc/conform.nvim",
+    opts = {
+      formatters_by_ft = {
+        nu = { "nufmt" },
+        ron = { "fmtron" },
+        tmux = { "shfmt" },
+
+        dockerfile = { "dprint" },
+        kdl = { "dprint" },
+
+        astro = { "biome" },
+        css = { "biome" },
+        graphql = { "biome" },
+        html = { "biome" },
+        javascript = { "biome" },
+        javascriptreact = { "biome" },
+        json = { "biome" },
+        jsonc = { "biome" },
+        markdown = { "biome" },
+        scss = { "biome" },
+        svelte = { "biome" },
+        svg = { "biome" },
+        typescript = { "biome" },
+        typescriptreact = { "biome" },
+        vue = { "biome" },
+        yaml = { "biome" },
+      },
+      formatters = {
+        fmtron = {
+          command = "fmtron",
+          args = { "-" },
+        },
+      },
+    },
+  },
+  {
+    "neovim/nvim-lspconfig",
+    opts = {
+      servers = {
+        typos_lsp = {},
+
+        clangd = {},
+        denols = {},
+        gopls = {},
+        just = {},
+        kmp_lsp = {},
+        nil_ls = {},
+        nushell = {},
+        perl_lsp = {},
+        phpantom_lsp = {},
+        rust_analyzer = {},
+        tinymist = { single_file_support = true, settings = { formatterMode = "typstyle" } },
+        ts_ls = {},
+        ty = {},
+        zls = {},
+
+        dts_lsp = {},
+        jsonls = { init_options = { provideFormatter = false } },
+        kconfig_lsp = {},
+        tombi = {},
+        yamlls = { settings = { yaml = { format = { enable = true } } } },
+
+        kdl_lsp = {},
+        ruff = {},
+        sqruff = { filetypes = { "sql", "mysql" } },
+
+        markdown_oxide = {},
+
+        mise = {},
+      },
+    },
+  },
+}
