@@ -15,11 +15,6 @@ alias i := install
 @install config="dotfiles.yaml":
     dotbot -d {{ justfile_dir() }}/src -c {{ justfile_dir() }}/{{ config }}
 
-[group("setup")]
-@create-work-dirs:
-    -mkdir -- {{ home_dir() }}/dev
-    -mkdir -- {{ home_dir() }}/tmp
-
 [android]
 [group("setup")]
 @termux-font-install url="https://github.com/ryanoasis/nerd-fonts/raw/refs/heads/master/patched-fonts/JetBrainsMono/Ligatures/JetBrainsMonoNerdFont-Regular.ttf":

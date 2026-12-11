@@ -7,6 +7,10 @@
 
 - clean: ["~", "~/.config"]
 
+- create:
+    - ~/dev
+    - ~/tmp
+
 - link:
     ~/.config/:
       glob: true
